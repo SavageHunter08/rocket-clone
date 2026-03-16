@@ -1,0 +1,68 @@
+{
+  "competitor": "Lovable.dev",
+  "url": "https://lovable.dev",
+  "scrapedAt": "2026-03-16",
+  "source": "WebSearch (Firecrawl API unavailable due to sandbox restrictions)",
+  "homepage": {
+    "title": "Lovable - Vibe Code Apps & Websites with AI, Fast",
+    "headline": "See your vision transform into a working prototype in real-time as AI builds it for you",
+    "subheadline": "Iterate on your creation with simple feedback and deploy it to the world with one click",
+    "tagline": "Vibe Code Apps & Websites with AI, Fast",
+    "ctas": [
+      "Start building"
+    ],
+    "valuePropositions": [
+      "See your vision transform into a working prototype in real-time",
+      "Iterate on your creation with simple feedback",
+      "Deploy it to the world with one click",
+      "Ship your ideas in days, not months",
+      "Your AI cofounder and development team"
+    ],
+    "features": [
+      "Real-time prototype building as AI constructs it",
+      "Simple feedback-based iteration",
+      "One-click deployment",
+      "Chat mode & follow-up questions for better planning",
+      "Template library (portfolio, blog, ecommerce, event platform, etc.)"
+    ],
+    "socialProof": [
+      "Millions of builders are already turning ideas into reality",
+      "0M+ projects built on Lovable",
+      "0K+ projects built per day on Lovable",
+      "$200M ARR after one year",
+      "$10M ARR in 60 days with 15 people",
+      "85% Day 30 retention rate (better than ChatGPT)",
+      "40,000 paying users and growing",
+      "100,000+ community members",
+      "1,000+ consecutive hours of live Discord conversation"
+    ],
+    "userStories": [
+      "Tom had zero coding experience, built Elora Health in one month, launched to real customers",
+      "Sabrine with no technical background built Plinq to make public criminal data accessible, grew to 10,000+ users in 3 months",
+      "Lovable fans hosting 10 to 30 meetups and hackathons every week"
+    ],
+    "templates": [
+      "Personal portfolio",
+      "Lovable slides",
+      "Fashion blog",
+      "Event platform",
+      "Ecommerce store",
+      "Architect portfolio",
+      "Personal blog",
+      "Lifestyle blog"
+    ]
+  },
+  "keyPages": {
+    "founders": {
+      "headline": "Best No-Code App Builder for Founders",
+      "positioning": "AI cofounder and development team",
+      "tagline": "Ship your ideas in days, not months"
+    },
+    "hallOfFame": {
+      "url": "https://lovable.dev/hall-of-fame"
+    },
+    "oneYearBlog": {
+      "headline": "One year of Lovable: Welcome to the age of the builder"
+    }
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "meta": {
+    "generatedAt": "2026-03-16",
+    "purpose": "Copywriting-focused competitor analysis for rocket.new",
+    "competitors": ["bolt.new", "lovable.dev", "v0.dev", "replit.com", "cursor.com"],
+    "dataSource": "WebSearch-based scraping (Firecrawl API calls blocked by sandbox; data gathered via web search of live sites)"
+  },
+
+  "headlinesAndHooks": {
+    "summary": "All competitors lead with action-oriented, benefit-first headlines. The dominant pattern is 'Build X with AI' framing. Bolt and Replit emphasize speed and zero-setup. Lovable focuses on vision-to-reality transformation. V0 emphasizes collaboration. Cursor differentiates by targeting developers with 'self-driving codebases' — a more technical, aspirational hook.",
+    "competitors": {
+      "bolt.new": {
+        "primaryHeadline": "Build and scale high-performing websites & apps using your words",
+        "hooks": [
+          "Join millions and start building today",
+          "Stop building from scratch. Start building on-brand.",
+          "The vibe coding revolution enters its next phase"
+        ],
+        "tone": "Empowering, populist, momentum-driven",
+        "pattern": "Verb-first imperative ('Build...', 'Stop...', 'Start...', 'Join...')"
+      },
+      "lovable.dev": {
+        "primaryHeadline": "See your vision transform into a working prototype in real-time as AI builds it for you",
+        "hooks": [
+          "Vibe Code Apps & Websites with AI, Fast",
+          "Ship your ideas in days, not months",
+          "Welcome to the age of the builder"
+        ],
+        "tone": "Aspirational, founder-centric, emotionally resonant",
+        "pattern": "Vision-to-reality transformation narrative"
+      },
+      "v0.dev": {
+        "primaryHeadline": "Your collaborative AI assistant to design, iterate, and scale full-stack applications for the web",
+        "hooks": [
+          "Build Agents, Apps, and Websites with AI",
+          "Generate UI with simple text prompts. Copy, paste, ship.",
+          "Go from idea to production in seconds"
+        ],
+        "tone": "Professional, understated, developer-friendly",
+        "pattern": "Functional benefit description with Vercel brand authority"
+      },
+      "replit.com": {
+        "primaryHeadline": "Build and deploy software collaboratively with the power of AI without spending a second on setup",
+        "hooks": [
+          "Go from idea to app in minutes with natural language",
+          "More than a pretty UI maker",
+          "Turn natural language into apps and websites"
+        ],
+        "tone": "Practical, no-nonsense, differentiation-focused",
+        "pattern": "Pain-point negation ('without spending a second on setup', 'no coding required')"
+      },
+      "cursor.com": {
+        "primaryHeadline": "Towards self-driving codebases",
+        "hooks": [
+          "The best way to code with AI",
+          "Manual to agentic coding, in one familiar editor",
+          "Built to make you extraordinarily productive"
+        ],
+        "tone": "Visionary, technical, superlative-driven",
+        "pattern": "Aspirational future-state ('Towards...') combined with superlatives ('best', 'extraordinarily')"
+      }
+    },
+    "insights": [
+      "4 out of 5 competitors use 'Build' as the primary action verb — it is the dominant framing in this space",
+      "Speed language is universal: 'minutes', 'seconds', 'days not months', '10x faster'",
+      "Cursor is the only competitor NOT using 'build' framing — they use 'code' framing instead, targeting a developer audience",
+      "Lovable stands out with the most emotionally-charged, founder-centric language",
+      "Bolt leans heavily into social proof in headlines ('Join millions')"
+    ]
+  },
+
+  "ctas": {
+    "summary": "CTAs cluster into two camps: 'Start building' (action-oriented, low commitment) and 'Download' (Cursor only, product-specific). All competitors offer free entry. None use urgency or scarcity language — the dominant approach is frictionless onboarding.",
+    "competitors": {
+      "bolt.new": {
+        "primaryCTA": "Start building today",
+        "secondaryCTAs": ["Start for free", "Join millions and start building today"],
+        "urgencyLanguage": "None explicit — 'today' is the only time reference",
+        "frictionReduction": "'Start for free' removes cost objection upfront"
+      },
+      "lovable.dev": {
+        "primaryCTA": "Start building",
+        "secondaryCTAs": [],
+        "urgencyLanguage": "None",
+        "frictionReduction": "Single, simple CTA reduces decision paralysis"
+      },
+      "v0.dev": {
+        "primaryCTA": "Chat with v0",
+        "secondaryCTAs": ["Log in"],
+        "urgencyLanguage": "None",
+        "frictionReduction": "'Chat' framing makes it feel conversational, not committal"
+      },
+      "replit.com": {
+        "primaryCTA": "Start building",
+        "secondaryCTAs": ["Create for Free"],
+        "urgencyLanguage": "None",
+        "frictionReduction": "'Create for Free' explicitly removes cost barrier"
+      },
+      "cursor.com": {
+        "primaryCTA": "Download for macOS",
+        "secondaryCTAs": ["Download for Free", "Download"],
+        "urgencyLanguage": "None",
+        "frictionReduction": "'for Free' added to download CTA; platform-specific CTA (macOS) adds personalization"
+      }
+    },
+    "insights": [
+      "'Start building' is the single most common CTA across this category — used by 3 out of 5 competitors",
+      "No competitor uses urgency/scarcity tactics (no 'Limited time', 'Only X spots left', etc.)",
+      "All competitors lead with free access — the category norm is freemium with zero upfront cost",
+      "V0 uniquely frames the CTA as a conversation ('Chat with v0') rather than a build action",
+      "Cursor is the only download-first CTA — reflecting its desktop app model vs. browser-based competitors",
+      "OPPORTUNITY FOR ROCKET: Introducing even mild urgency or social proof in CTAs ('Join 50K builders', 'Start your first app in 60 seconds') could differentiate"
+    ]
+  },
+
+  "valuePropositions": {
+    "summary": "All competitors promise the same core transformation: natural language -> working software, fast. They differentiate on secondary axes: Bolt on scale/infrastructure, Lovable on founder empowerment, V0 on design quality, Replit on full-stack completeness, Cursor on developer productivity.",
+    "corePromiseByCompetitor": {
+      "bolt.new": "Build and scale production apps using just words — with enterprise infrastructure built in",
+      "lovable.dev": "Transform your vision into a working prototype in real-time — ship in days, not months",
+      "v0.dev": "Design, iterate, and scale full-stack web apps with an AI collaborator",
+      "replit.com": "Build and deploy complete software with AI — no setup, full stack, real backends",
+      "cursor.com": "The most productive way to code — AI agents that drive your codebase toward autonomy"
+    },
+    "differentiationAxes": {
+      "bolt.new": ["Scale/enterprise infrastructure", "All-in-one platform (hosting, DB, auth, payments)", "Largest user base claim"],
+      "lovable.dev": ["Founder/non-technical empowerment", "Community & social movement", "Real-time visual building"],
+      "v0.dev": ["Design quality & polish", "Vercel ecosystem integration", "Enterprise/team workflows"],
+      "replit.com": ["Full-stack completeness (backend emphasis)", "Zero setup", "Effort-based transparent pricing"],
+      "cursor.com": ["Developer productivity (not no-code)", "Familiar IDE experience", "Autonomous agent vision"]
+    },
+    "sharedClaims": [
+      "Natural language to working app",
+      "No coding required (except Cursor)",
+      "Fast: minutes/seconds/days",
+      "Free to start",
+      "AI-powered"
+    ],
+    "insights": [
+      "The 'natural language -> app' promise is now table stakes — every competitor claims it",
+      "Replit uniquely attacks competitors with 'More than a pretty UI maker' — directly calling out superficial outputs",
+      "Bolt's 'using your words' is the simplest articulation of the core promise",
+      "Lovable's 'AI cofounder' framing is unique and emotionally powerful for solo founders",
+      "OPPORTUNITY FOR ROCKET: The space is crowded on 'build fast with AI'. Differentiation needs to come from a unique angle — quality of output, specific use case, or unique workflow"
+    ]
+  },
+
+  "socialProofPatterns": {
+    "summary": "Social proof strategies vary significantly. Bolt leads with scale (millions). Lovable leads with revenue metrics and user stories. Cursor leads with enterprise logos. V0 uses enterprise testimonials. Replit uses authentic user tweets.",
+    "competitors": {
+      "bolt.new": {
+        "type": "Scale/numbers",
+        "proof": ["Join millions", "Millions of users"],
+        "pattern": "Vague large numbers to imply market dominance"
+      },
+      "lovable.dev": {
+        "type": "Revenue metrics + user success stories",
+        "proof": [
+          "$200M ARR after one year",
+          "$10M ARR in 60 days with 15 people",
+          "85% Day 30 retention (better than ChatGPT)",
+          "40,000 paying users",
+          "100,000+ community members",
+          "Tom: zero coding experience, built Elora Health in one month",
+          "Sabrine: no technical background, built Plinq, 10,000+ users in 3 months",
+          "10-30 meetups/hackathons every week worldwide"
+        ],
+        "pattern": "Specific, verifiable metrics + relatable founder stories with concrete outcomes"
+      },
+      "v0.dev": {
+        "type": "Enterprise testimonial",
+        "proof": ["At Vanta, every PM on my team has a v0 license. Even non-technical PMs are now building interactive prototypes and getting customer feedback in days, not weeks."],
+        "pattern": "Named company testimonial emphasizing unexpected user adoption"
+      },
+      "replit.com": {
+        "type": "Authentic user tweets",
+        "proof": [
+          "Tried ALL the vibe coding tools and the only one that actually works is @Replit",
+          "I'm having an absolute blast with @Replit. It's such a seamless product. Have churned from all of the other '$0 to $20M in 2 months' ARR companies"
+        ],
+        "pattern": "Raw, unpolished user testimonials that reference competitor comparison"
+      },
+      "cursor.com": {
+        "type": "Enterprise case study",
+        "proof": ["Over 90% of developers at Salesforce now use Cursor, driving double-digit improvements in cycle time, PR velocity, and code quality"],
+        "pattern": "Single powerful enterprise stat from a recognizable brand"
+      }
+    },
+    "insights": [
+      "Lovable has BY FAR the most aggressive social proof strategy — specific revenue numbers, retention comparisons to ChatGPT, and detailed user stories",
+      "Replit's strategy of showing tweets that directly compare to competitors is clever and authentic",
+      "Cursor's single Salesforce stat is extremely high-leverage — one data point but from an iconic company",
+      "V0 leverages the Vercel brand as implicit social proof even without explicit stats",
+      "Bolt's 'millions' claim is vague — lacks the specificity that makes Lovable's proof more compelling",
+      "OPPORTUNITY FOR ROCKET: Combine approaches — specific numbers (like Lovable) + named companies (like Cursor) + authentic user voice (like Replit)"
+    ]
+  },
+
+  "objectionHandling": {
+    "summary": "Competitors preemptively address the same core objections: 'I can't code', 'It's too expensive', 'AI output looks generic', 'It only does frontend'. No competitor addresses data privacy or AI reliability concerns on their homepage.",
+    "objectionsByCompetitor": {
+      "bolt.new": {
+        "cantCode": "Build using your words — no coding mentioned",
+        "tooExpensive": "Start for free, unlock advanced features as you grow",
+        "onlyFrontend": "Databases, hosting, authentication, SEO, payments, and storage all included",
+        "looksGeneric": "Stop building from scratch. Start building on-brand.",
+        "tooComplex": "No extra accounts, no steep learning curve"
+      },
+      "lovable.dev": {
+        "cantCode": "Zero coding experience — built and launched to real customers (via user stories)",
+        "needsTeam": "Your AI cofounder and development team",
+        "tooSlow": "Ship your ideas in days, not months",
+        "notReal": "See your vision transform into a working prototype in real-time"
+      },
+      "v0.dev": {
+        "cantDesign": "Generate UI with simple text prompts",
+        "tooSlow": "Go from idea to production in seconds",
+        "needsDev": "Even non-technical PMs are now building interactive prototypes (via Vanta testimonial)",
+        "notEnterprise": "Smart, secure infrastructure — enterprise plan available"
+      },
+      "replit.com": {
+        "onlyFrontend": "More than a pretty UI maker — Replit AI codes your backend with features like a database and auth",
+        "tooMuchSetup": "Without spending a second on setup",
+        "cantCode": "No coding required — simple natural language prompts",
+        "notProduction": "Ships production-ready software 10x faster"
+      },
+      "cursor.com": {
+        "unfamiliarTool": "In one familiar editor",
+        "notProductive": "Built to make you extraordinarily productive",
+        "limitedScope": "Self-driving codebases — agents in any terminal or script",
+        "notEnterprise": "90% of Salesforce developers use Cursor"
+      }
+    },
+    "unaddressedObjections": [
+      "AI reliability / hallucination concerns",
+      "Data privacy and code ownership",
+      "Vendor lock-in",
+      "Long-term maintenance of AI-generated code",
+      "Performance of generated applications",
+      "SEO quality of generated sites"
+    ],
+    "insights": [
+      "Replit is the most aggressive at objection handling — 'More than a pretty UI maker' directly attacks the perception that AI builders only do superficial UI",
+      "Bolt addresses the most objections on homepage — cost, complexity, scope, and branding",
+      "Lovable handles objections through stories rather than claims — showing non-technical founders succeeding",
+      "OPPORTUNITY FOR ROCKET: Address the unaddressed objections — AI reliability, code quality, vendor lock-in, data privacy. These are real concerns that NO competitor tackles on their homepage"
+    ]
+  },
+
+  "pageStructure": {
+    "summary": "All competitors follow a similar homepage structure: Hero with headline + CTA -> Feature showcase -> Social proof -> Secondary CTA. Lovable adds user stories. Bolt adds pricing preview. Cursor leads with vision/product news.",
+    "commonPattern": [
+      "1. Hero section: Primary headline + input/CTA",
+      "2. Value proposition bullets or feature grid",
+      "3. Social proof (testimonials, stats, logos)",
+      "4. Feature deep-dive sections",
+      "5. Templates or examples gallery",
+      "6. Final CTA / pricing teaser"
+    ],
+    "competitorVariations": {
+      "bolt.new": {
+        "uniqueElement": "Chat input as primary CTA — the hero IS the product",
+        "structure": "Chat input hero -> Feature grid (DB, auth, hosting) -> Social proof -> Templates -> Pricing teaser",
+        "inputPlaceholder": "Type your idea into the chat"
+      },
+      "lovable.dev": {
+        "uniqueElement": "Real-time building preview + user success stories prominently featured",
+        "structure": "Hero with real-time preview -> Builder stories -> Features -> Templates -> Community proof"
+      },
+      "v0.dev": {
+        "uniqueElement": "Chat-first interface — homepage IS the product (conversational UI)",
+        "structure": "Chat interface -> Community gallery -> Enterprise section"
+      },
+      "replit.com": {
+        "uniqueElement": "Builder tool pages for specific use cases (landing pages, web apps, etc.)",
+        "structure": "Hero -> Feature pillars -> User testimonials -> Use-case specific builder pages"
+      },
+      "cursor.com": {
+        "uniqueElement": "Product news/vision statement as hero — changelog-driven homepage",
+        "structure": "Vision headline -> Product news/changelog -> Download CTA -> Feature highlights -> Enterprise proof"
+      }
+    },
+    "insights": [
+      "Bolt and V0 both make the homepage the product — you can start building directly from the landing page",
+      "This 'homepage-as-product' pattern removes one step from the conversion funnel",
+      "Cursor is the outlier — it leads with vision/news rather than a build prompt, reflecting its developer audience",
+      "Lovable is the most narrative-driven — user stories create emotional connection before feature lists",
+      "OPPORTUNITY FOR ROCKET: Consider the 'homepage-as-product' approach (like Bolt/V0) combined with Lovable's storytelling. Let users start building immediately while showing what others have built"
+    ]
+  },
+
+  "keyTakeawaysForRocket": {
+    "copywritingPlaybook": [
+      "Lead with a verb-first, benefit-driven headline — 'Build' is expected but 'Launch', 'Ship', or 'Create' could differentiate",
+      "The CTA should be 'Start building' or similar — low commitment, action-oriented, free-first",
+      "Address the 'only frontend' objection early — backend capabilities (DB, auth, hosting) are now table stakes",
+      "Use specific social proof numbers, not vague claims — '$X ARR' and 'Y users' beat 'millions'",
+      "Include at least one relatable user story with a concrete outcome",
+      "Frame the AI as a collaborator/cofounder, not just a tool",
+      "Make the homepage interactive — let users start building without signing up"
+    ],
+    "gapsToExploit": [
+      "No competitor addresses AI reliability or code quality concerns on homepage",
+      "No competitor talks about data privacy or ownership upfront",
+      "No competitor uses urgency or scarcity in CTAs — mild urgency could boost conversion",
+      "No competitor explicitly addresses 'What happens when I outgrow the AI?' — migration/scaling story is missing",
+      "Cursor owns the developer market; everyone else fights for non-technical users — pick a lane or bridge both",
+      "No competitor emphasizes speed of the OUTPUT (how fast the generated app runs) — only speed of BUILDING"
+    ],
+    "toneRecommendation": "Confident but not arrogant. Specific but not technical. Empowering but not condescending. Lovable's founder-centric warmth + Bolt's action-oriented clarity + Replit's honest differentiation is the ideal blend."
+  }
+}

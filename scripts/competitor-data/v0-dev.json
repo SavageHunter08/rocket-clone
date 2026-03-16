@@ -1,0 +1,50 @@
+{
+  "competitor": "V0.dev",
+  "url": "https://v0.dev",
+  "scrapedAt": "2026-03-16",
+  "source": "WebSearch (Firecrawl API unavailable due to sandbox restrictions)",
+  "homepage": {
+    "title": "v0 by Vercel - Build Agents, Apps, and Websites with AI",
+    "headline": "Your collaborative AI assistant to design, iterate, and scale full-stack applications for the web",
+    "tagline": "Build Agents, Apps, and Websites with AI",
+    "ctas": [
+      "Chat with v0",
+      "Just go to v0.dev and log in"
+    ],
+    "valuePropositions": [
+      "Generate UI with simple text prompts",
+      "Copy, paste, ship",
+      "Go from idea to production in seconds with smart, secure infrastructure",
+      "Spin up landing pages, dashboards, and reports in minutes",
+      "Move faster on campaigns without waiting in the dev queue",
+      "Create the most striking designs with polish, animation, and interactions"
+    ],
+    "features": [
+      "AI-powered code generation",
+      "Chat interface for building",
+      "Project management",
+      "Deployment features",
+      "Vercel integration",
+      "Platform API with programmatic access",
+      "Community sharing of designs"
+    ],
+    "socialProof": [
+      "At Vanta, every PM on my team has a v0 license. Even non-technical PMs are now building interactive prototypes and getting customer feedback in days, not weeks."
+    ]
+  },
+  "keyPages": {
+    "enterprise": {
+      "headline": "v0 Enterprise",
+      "tagline": "Go from idea to production in seconds with smart, secure infrastructure",
+      "features": [
+        "Priority access, no concurrent user limits",
+        "Content not used for training",
+        "Builder role: create deployments, manage integrations and environment variables",
+        "Creator role: create chats and projects, add sources"
+      ]
+    },
+    "signup": {
+      "title": "Sign Up - v0 by Vercel | AI-Powered Web Development"
+    }
+  }
+}

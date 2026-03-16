@@ -1,26 +1,149 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-heading: #1a1a1a;
+  --color-body: #666;
+  --color-onColor-heading: #fff;
+  --color-onColor-body: rgba(255, 255, 255, 0.7);
+  --color-surface-card: #f5f5f5;
+  --color-surface-default: #fff;
+  --color-link: #0066cc;
+  --color-outline-default: #e5e5e5;
+  --color-surface-button-default: #1a1a1a;
+  --color-surface-button-default-hover: #333;
+  --color-surface-button-onColor: #fff;
+  --color-surface-button-onColor-hover: #f0f0f0;
+  --color-surface-glassmore-header: rgba(255, 255, 255, 0.8);
+  --color-surface-glassmore-10: rgba(255, 255, 255, 0.1);
+  --color-surface-glassmore-20: rgba(255, 255, 255, 0.2);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-heading: var(--color-heading);
+  --color-body: var(--color-body);
+  --color-onColor-heading: var(--color-onColor-heading);
+  --color-onColor-body: var(--color-onColor-body);
+  --color-surface-card: var(--color-surface-card);
+  --color-surface-default: var(--color-surface-default);
+  --color-link: var(--color-link);
+  --color-outline-default: var(--color-outline-default);
+  --color-surface-button-default: var(--color-surface-button-default);
+  --color-surface-button-default-hover: var(--color-surface-button-default-hover);
+  --color-surface-button-onColor: var(--color-surface-button-onColor);
+  --color-surface-button-onColor-hover: var(--color-surface-button-onColor-hover);
+  --font-sans: var(--font-inter);
+  --radius-8: 8px;
+  --radius-10: 10px;
+  --radius-12: 12px;
+  --radius-24: 24px;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-surface-default);
+  color: var(--color-heading);
+  font-family: var(--font-inter), sans-serif;
+}
+
+.container {
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* Marquee animations */
+@keyframes marquee-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animate-marquee-left {
+  animation: marquee-left 40s linear infinite;
+}
+
+.animate-marquee-right {
+  animation: marquee-right 40s linear infinite;
+}
+
+/* Logo marquee */
+@keyframes marquee-logos {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-container {
+  overflow: hidden;
+  width: 100%;
+}
+
+.marquee-content {
+  display: flex;
+  animation: marquee-logos 30s linear infinite;
+  width: max-content;
+}
+
+/* Glass blur background */
+.bg-blur {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Overlay backgrounds */
+.overlay_bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.1));
+  pointer-events: none;
+}
+
+.overlay_bg_top::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), transparent);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Right animation on hover */
+.rightAnimation {
+  transition: transform 0.2s ease;
+}
+.rightAnimation:hover {
+  transform: translateX(2px);
+}
+
+/* Arrow animate */
+.arrowAnimate {
+  display: inline-flex;
+  transition: transform 0.2s ease;
+}
+.rightAnimation:hover .arrowAnimate {
+  transform: translateX(4px);
+}
+
+/* Shadow for chat input */
+.shadow-chat {
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
 }

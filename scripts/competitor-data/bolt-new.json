@@ -1,0 +1,51 @@
+{
+  "competitor": "Bolt.new",
+  "url": "https://bolt.new",
+  "scrapedAt": "2026-03-16",
+  "source": "WebSearch (Firecrawl API unavailable due to sandbox restrictions)",
+  "homepage": {
+    "title": "Bolt AI builder: Websites, apps & prototypes",
+    "headline": "Build and scale high-performing websites & apps using your words",
+    "subheadline": "Join millions and start building today.",
+    "secondaryHeadline": "Stop building from scratch. Start building on-brand.",
+    "description": "Bolt is an AI-powered builder for websites, web apps, and mobile apps that transforms ideas into working products in minutes simply by typing an idea into the chat.",
+    "ctas": [
+      "Start building today",
+      "Start for free",
+      "Join millions and start building today"
+    ],
+    "valuePropositions": [
+      "Go from idea to live product — build prototypes in hours, launch businesses in days",
+      "From landing page to product, all in one flow",
+      "Everything you need inside one familiar interface — no extra accounts, no steep learning curve",
+      "Professional-grade AI agents and enterprise-level backend infrastructure with a visual interface"
+    ],
+    "features": [
+      "Unlimited databases that create automatically with no manual setup required",
+      "Built-in authentication management — easily add user sign-up capabilities",
+      "Native authentication inside Bolt Cloud backend",
+      "Hosting, databases, integrations and more included",
+      "Databases, hosting, authentication, SEO, payments, and storage all included and intelligently managed",
+      "Real-time collaboration with team members, role-based permissions",
+      "Native integrations with GitHub, Figma, Supabase, and more"
+    ],
+    "socialProof": [
+      "Join millions",
+      "Millions of users"
+    ],
+    "pricing": {
+      "free": "300,000 token daily limit, 1M token monthly limit, 10 GB bandwidth, Made in Bolt badge",
+      "pro": "30 GB bandwidth + 1M requests/month, pay as you go for more",
+      "teams": "Shared workspaces, role-based permissions, enterprise-grade protections",
+      "enterprise": "Prototype, launch, and scale"
+    }
+  },
+  "keyPages": {
+    "enterprise": {
+      "headline": "Bolt is for enterprise: Prototype, launch, and scale"
+    },
+    "blog": {
+      "notablePost": "The vibe coding revolution enters its next phase: Introducing Bolt v2"
+    }
+  }
+}

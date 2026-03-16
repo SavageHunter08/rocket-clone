@@ -1,0 +1,54 @@
+{
+  "competitor": "Replit.com",
+  "url": "https://replit.com",
+  "scrapedAt": "2026-03-16",
+  "source": "WebSearch (Firecrawl API unavailable due to sandbox restrictions)",
+  "homepage": {
+    "title": "Replit - Build apps and sites with AI",
+    "headline": "Build and deploy software collaboratively with the power of AI without spending a second on setup",
+    "ctas": [
+      "Start building",
+      "Create for Free"
+    ],
+    "valuePropositions": [
+      "Go from idea to app in minutes with natural language",
+      "Turn your ideas into real working apps using simple natural language prompts — no coding required",
+      "More than a pretty UI maker, Replit AI codes your backend with features like a database and auth",
+      "Automate the repetitive parts of coding, so you can stay focused on taking your idea to software",
+      "Build and deploy software collaboratively with the power of AI without spending a second on setup"
+    ],
+    "features": [
+      "Agent 4: fastest and most versatile Agent — ships production-ready software 10x faster",
+      "Design freedom with visual capabilities",
+      "Parallel agents handling auth, database, and front-end design simultaneously",
+      "Create mobile and web apps, landing pages, decks, and videos in one project",
+      "True end-to-end software creation through natural language conversation",
+      "Real-time collaboration",
+      "Code-based environment for full control"
+    ],
+    "socialProof": [
+      "Tried ALL the vibe coding tools and the only one that actually works is @Replit. Built and deployed an actually functional web app within a couple hours.",
+      "I'm having an absolute blast with @Replit. It's such a seamless product. Have churned from all of the other '$0 to $20M in 2 months' ARR companies, quality of output is just not the same."
+    ],
+    "pricing": {
+      "model": "Effort-based pricing — simple changes cost less than $0.25, complex tasks bundled into one checkpoint",
+      "core": "$20/month",
+      "pro": "Tiered monthly credit options from $100 to $4,000/month with largest discounts",
+      "modes": "Economy Mode, Power Mode (all plans), Turbo Mode (Pro and Enterprise)"
+    }
+  },
+  "keyPages": {
+    "ai": {
+      "headline": "Replit AI - Turn natural language into apps and websites"
+    },
+    "agent": {
+      "headline": "Agent - Ships production-ready software 10x faster"
+    },
+    "build": {
+      "headline": "AI App & Website Builders"
+    },
+    "customers": {
+      "url": "https://replit.com/usecases/customers"
+    }
+  }
+}

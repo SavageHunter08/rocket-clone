@@ -1,0 +1,50 @@
+{
+  "competitor": "Cursor.com",
+  "url": "https://cursor.com",
+  "scrapedAt": "2026-03-16",
+  "source": "WebSearch (Firecrawl API unavailable due to sandbox restrictions)",
+  "homepage": {
+    "title": "Cursor: The best way to code with AI",
+    "headline": "Towards self-driving codebases",
+    "subheadline": "We're making a part of our multi-agent research harness available to try today in preview",
+    "tagline": "The best way to code with AI",
+    "secondaryHeadline": "Manual to agentic coding, in one familiar editor",
+    "description": "Built to make you extraordinarily productive, Cursor is the best way to build software with AI agents.",
+    "ctas": [
+      "Download for macOS",
+      "Download for Free",
+      "Download"
+    ],
+    "valuePropositions": [
+      "The best way to code with AI",
+      "Manual to agentic coding, in one familiar editor",
+      "Built to make you extraordinarily productive",
+      "Towards self-driving codebases",
+      "The best way to build software with AI agents"
+    ],
+    "features": [
+      "Tab: Custom autocomplete model predicts your next actions with striking speed and precision",
+      "Agent: Run agents in any terminal or script",
+      "Automations (Mar 2026)",
+      "Plugins on the Cursor Marketplace (Mar 2026)",
+      "Cursor in JetBrains IDEs (Mar 2026)",
+      "Focus share, switching rates, and rolling engagement tracking"
+    ],
+    "socialProof": [
+      "Over 90% of developers at Salesforce now use Cursor, driving double-digit improvements in cycle time, PR velocity, and code quality"
+    ]
+  },
+  "keyPages": {
+    "features": {
+      "url": "https://cursor.com/features",
+      "tabDescription": "Our custom autocomplete model predicts your next actions",
+      "agentDescription": "Run agents in any terminal or script"
+    },
+    "product": {
+      "headline": "Cursor Agent"
+    },
+    "enterprise": {
+      "url": "https://cursor.com/enterprise"
+    }
+  }
+}
